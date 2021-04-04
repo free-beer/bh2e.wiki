@@ -1,0 +1,15 @@
+This page will cover details that are applicable across all parts of the system.
+
+## Action Icons
+
+The user interfaces for the system makes use of a set of small orange-coloured icons. An example of the system character sheet with a few of these icons outlined in red is shown below.
+
+![UI Icons Example](/documentation/images/image003.png?raw=true "Character Sheet Icons")
+
+These icons are clickable and doing so triggers an action of some sort linked with the icon. If you hover your mouse cursor over such an icon then after a moment or so you'll get a little pop up text that will give you some indication of what the action icon is used for. Clicking on the icon will trigger the associated action. When an action is triggered, if there is feedback resulting from the action, then this will generally be sent to the Foundry Chat Log.
+
+Some icons, such as many of the dice icons, have functionality that can be changed based on holding down keys on your keyboard. So, for example, holding the Shift key when clicking an action icon to make an Attack Roll or an Attribute Test will do so with Advantage (i.e. 2d20 will be rolled and the lowest die will be the one retained). Likewise, holding the Control (Ctrl) key while clicking on these icons will cause the roll to be made with Disadvantage (i.e. 2d20 will be rolled and the highest die will be the one retained).
+
+## Drag & Drop
+
+The system allows you to create various game related entities such as characters, armour and equipment. The Foundry system divides these entities into two distinct categories - actors and items. For the purposes of The Black Hack 2e, actors include characters and creatures and everything else is an item including things like abilities. Actors can 'possess' items, reflecting the fact that characters have equipment and both characters and creatures have abilities. To add an item to an actor, open the actor sheet in Foundry and drag and drop the item you want to associate with them from the item menu. Note that actor sheets will display specific categories of items in their own section and, if an actor sheet does not possess a relevant section, then the item may not be displayed.
