@@ -6,4 +6,4 @@ On this dialog you can edit the name of your ability and provide a representativ
 
 ## Adding Abilities
 
-To add an ability to a character or creature open the relevant character or creature sheet and drag and drop the ability from the list in Foundry.
+To add an ability to a character or creature open the relevant character or creature sheet and drag and drop the ability from the list in Foundry on to the sheet.
