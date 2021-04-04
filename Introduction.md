@@ -8,6 +8,8 @@ The user interfaces for the system makes use of a set of small orange-coloured i
 
 These icons are clickable and doing so triggers an action of some sort linked with the icon. If you hover your mouse cursor over such an icon then after a moment or so you'll get a little pop up text that will give you some indication of what the action icon is used for. Clicking on the icon will trigger the associated action. When an action is triggered, if there is feedback resulting from the action, then this will generally be sent to the Foundry Chat Log.
 
+### Extended Functionality
+
 Some icons, such as many of the dice icons, have functionality that can be changed based on holding down keys on your keyboard. So, for example, holding the Shift key when clicking an action icon to make an Attack Roll or an Attribute Test will do so with Advantage (i.e. 2d20 will be rolled and the lowest die will be the one retained). Likewise, holding the Control (Ctrl) key while clicking on these icons will cause the roll to be made with Disadvantage (i.e. 2d20 will be rolled and the highest die will be the one retained).
 
 ## Drag & Drop
