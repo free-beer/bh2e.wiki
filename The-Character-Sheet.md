@@ -40,7 +40,9 @@ The final icon that will be shown in the equipment list of action icons will del
 
 ## Abilities
 
-Beneath the equipment area on the character sheet is the characters abilities area. This will be used to list abilities that the character has acquired from their race, class or any other source desired. The only action icon offered for abilities is the one to allow them to be removed from the list of character abilities.
+Beneath the equipment area on the character sheet is the characters abilities area. This will be used to list abilities that the character has acquired from their race, class or any other source desired. The only action icon offered for abilities is the one to allow them to be removed from the list of character abilities. The abilities section of the character sheet will look something like the following...
+
+![Example Character Sheet Action Icons](https://raw.githubusercontent.com/free-beer/bh2e/master/documentation/images/image007.png)
 
 ## Description/Background
 
