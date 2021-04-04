@@ -1,0 +1,9 @@
+Monsters in the game are represented by a FoundryVTT actor type called creature. To create a new creature you need to open your game world, select the Actors Directory tab from the FoundryVTT menu and click on the Create Actor button. This will popup a small dialog into which you can enter the name for your new creature. Next select the 'creature' option from the type dropdown field and click on the Create New Actor button. A base record will be created for your new creature and the create dialog will be replaced with one that looks something like the following...
+
+![Example Character Sheet Action Icons](https://raw.githubusercontent.com/free-beer/bh2e/master/documentation/images/image012.png)
+
+On this dialog you can edit the name of your creature and provide a representative image for it too if you so want by clicking on the picture in the top left hand corner of the dialog. Below this are two fields - one labelled Hit Dice and one labelled Hit Points. You can enter the creatures number of hit dice in the first and it's total hit point pool the second field.
+
+Below the hit dice and hit points fields are sections labelled Attacks and Abilities respectively. These will be used to display the creatures action options and special abilities. You can drag and drop abilities and creature attacks from the FoundryVTT items directory directly on to the creature sheet to add these items to your creature and they will be listed automatically.
+
+At the bottom of the dialog is an area for an creature description. Roll your mouse over this area and Foundry will display an edit icon. Click on this icon and you'll get an edit area into which you can enter your description for the creature. Remember to click the Save button on the edit area tool bar when you're happy with what you've entered.
