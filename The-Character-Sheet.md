@@ -40,4 +40,8 @@ The final icon that will be shown in the equipment list of action icons will del
 
 ## Abilities
 
+Beneath the equipment area on the character sheet is the characters abilities area. This will be used to list abilities that the character has acquired from their race, class or any other source desired. The only action icon offered for abilities is the one to allow them to be removed from the list of character abilities.
+
 ## Description/Background
+
+The final section, at the bottom of the character sheet, is an area to allow for the entry of descriptive text detailing the characters appearance, outlook, goals and back story. Roll your mouse over this area and an edit icon will appear. Clicking on this icon will activate an editor control that allows you to edit your character background and description. Remember to click on the Save icon in the editor tool bar when you are finished editing to ensure that the details entered are saved.
