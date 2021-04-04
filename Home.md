@@ -6,5 +6,7 @@ Welcome to the wiki for The Black Hack 2e FoundryVTT system. Follow one of the l
 
 [Equipment](https://github.com/free-beer/bh2e/wiki/Equipment)
 
+[Abilities](https://github.com/free-beer/bh2e/wiki/Abilities)
+
 
 
