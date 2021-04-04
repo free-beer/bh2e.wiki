@@ -4,7 +4,7 @@ This page will cover details that are applicable across all parts of the system.
 
 The user interfaces for the system makes use of a set of small orange-coloured icons. An example of the system character sheet with a few of these icons outlined in red is shown below.
 
-![UI Icons Example](/documentation/images/image003.png?raw=true "Character Sheet Icons")
+![Example Character Sheet Action Icons](https://raw.githubusercontent.com/free-beer/bh2e/master/documentation/images/image003.png)
 
 These icons are clickable and doing so triggers an action of some sort linked with the icon. If you hover your mouse cursor over such an icon then after a moment or so you'll get a little pop up text that will give you some indication of what the action icon is used for. Clicking on the icon will trigger the associated action. When an action is triggered, if there is feedback resulting from the action, then this will generally be sent to the Foundry Chat Log.
 
