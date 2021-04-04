@@ -2,4 +2,6 @@ Welcome to the wiki for The Black Hack 2e FoundryVTT system. Follow one of the l
 
 [Introduction](https://github.com/free-beer/bh2e/wiki/Introduction)
 
+[The Character Sheet](https://github.com/free-beer/bh2e/wiki/The-Character-Sheet)
+
 
