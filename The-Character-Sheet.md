@@ -14,23 +14,27 @@ The top area of the right hand part of the character sheet contains details rela
 
 This area contains a number of fields detailing aspects of your character. The following fields can be freely edited by clicking into them - name, player name, class, level, HP maximum and HP current. The remaining three fields - hit die, damage die (armed) and damage die (unarmed) - are dropdowns that you must select a value from the offered range.
 
-## The Character Equipment Area
+## The Main Character Sheet Body
 
-Beneath the character details area is the character equipment area that lists the weapons, armour and general equipment possessed by a character. This area that will look somewhat like the following...
+Beneath the character details area is a set of tabs. Brief details for what each tab possesses is given below.
+
+### Basics Tab
+
+The first tab, labelled the **Basics** tab, contains the character equipment area that lists the weapons, armour, general equipment and abilities possessed by a character. This area that will look somewhat like the following...
 
 ![Example Character Sheet Action Icons](https://raw.githubusercontent.com/free-beer/bh2e/master/documentation/images/image006.png)
 
-### Weapons
+#### Weapons
 
 There will be an entry in this section for each weapon that a character possesses. Weapons will be listed with their name, type (melee/ranged/unarmed), the attribute that they use for making attack rolls and their size (normal/large). To the right of these details, for each weapon, will be a set of action icons. The first icon will be a dice icon that makes an attack roll with the weapon. The second icon will delete the weapon from the characters equipment.
 
-### Armour
+#### Armour
 
 There will be an entry in this section for each piece of armour that a character possesses. Note that shields are considered armour and should be consider as such when creating them as equipment items. For each entry the section lists it's name, total armour dice and total number of currently broken armour dice. To the right of these details, for each piece of armour, are a set of actions items. The first icon breaks a single armour die for the item. The second icon repairs a single armour die for the item. The third icon will delete the piece of armour from the characters equipment.
 
 Note that there is a single action icon in the header for the armour area. This icon will repair all armour dice for all armour items that the character possesses and provides a short cut for when everything gets repaired.
 
-### Equipment
+#### Equipment
 
 There will be an entry in this section for all non-weapon and non-armour items that the character possesses. For each entry the section lists a name, a quantity possessed and a usage die if applicable. To the right of these details, for each piece of equipment, are a set of action icons. The icons listed will depend on whether or not an item of equipment makes use of the usage die.
 
@@ -38,12 +42,18 @@ For items that do have a usage die then the first icon shown will roll the usage
 
 The final icon that will be shown in the equipment list of action icons will delete the equipment item from the characters equipment list. Note that this icon is always available, even for items without a usage die.
 
-## Abilities
+#### Abilities
 
-Beneath the equipment area on the character sheet is the characters abilities area. This will be used to list abilities that the character has acquired from their race, class or any other source desired. The only action icon offered for abilities is the one to allow them to be removed from the list of character abilities. The abilities section of the character sheet will look something like the following...
+Beneath the equipment list is the characters abilities area. This will be used to list abilities that the character has acquired from their race, class or any other source desired. The only action icon offered for abilities is the one to allow them to be removed from the list of character abilities. The abilities section of the character sheet will look something like the following...
 
-![Example Character Sheet Action Icons](https://raw.githubusercontent.com/free-beer/bh2e/master/documentation/images/image007.png)
+### Spells Tab
 
-## Description/Background
+The spells tab has contents that act as a spell book for your character. You can visit the Magic section of the wiki for more details of what this tab contains and what functionality it provides.
 
-The final section, at the bottom of the character sheet, is an area to allow for the entry of descriptive text detailing the characters appearance, outlook, goals and back story. Roll your mouse over this area and an edit icon will appear. Clicking on this icon will activate an editor control that allows you to edit your character background and description. Remember to click on the Save icon in the editor tool bar when you are finished editing to ensure that the details entered are saved.
+### Prayers Tab
+
+The prayers tab has contents relating to prayers that your character knows. You can visit the Magic section of the wiki for more details of what this tab contains and what functionality it provides.
+
+### Background Tab
+
+The final tab contains an area to allow for the entry of descriptive text detailing the characters appearance, outlook, goals and back story. Roll your mouse over this area and an edit icon will appear. Clicking on this icon will activate an editor control that allows you to edit your character background and description. Remember to click on the Save icon in the editor tool bar when you are finished editing to ensure that the details entered are saved.
