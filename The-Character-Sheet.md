@@ -48,11 +48,11 @@ Beneath the equipment list is the characters abilities area. This will be used t
 
 ### Spells Tab
 
-The spells tab has contents that act as a spell book for your character. You can visit the Magic section of the wiki for more details of what this tab contains and what functionality it provides.
+The spells tab has contents that act as a spell book for your character. You can visit the [Magic section](https://github.com/free-beer/bh2e/wiki/Magic) of the wiki for more details of what this tab contains and what functionality it provides.
 
 ### Prayers Tab
 
-The prayers tab has contents relating to prayers that your character knows. You can visit the Magic section of the wiki for more details of what this tab contains and what functionality it provides.
+The prayers tab has contents relating to prayers that your character knows. You can visit the [Magic section](https://github.com/free-beer/bh2e/wiki/Magic) of the wiki for more details of what this tab contains and what functionality it provides.
 
 ### Background Tab
 
