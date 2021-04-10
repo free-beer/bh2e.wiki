@@ -10,5 +10,7 @@ Welcome to the wiki for The Black Hack 2e FoundryVTT system. Follow one of the l
 
 [Creatures](https://github.com/free-beer/bh2e/wiki/Creatures)
 
+[Magic](https://github.com/free-beer/bh2e/wiki/Magic)
+
 
 
