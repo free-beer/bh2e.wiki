@@ -30,7 +30,7 @@ The example shown relates to an Attack roll and shows a 'Roll Damage' button. Th
 
 ![Damage Roll Example](https://raw.githubusercontent.com/free-beer/bh2e/master/documentation/images/image020.png)
 
-Note that the damage roll is a standard roll so the black title bar can be clicked on to see specifics of the roll formula used and the actual result obtained. Note, in the case of a critical hit, the damage roll will be doubled.
+Note that the damage roll is a standard roll so the black title bar can be clicked on to see specifics of the roll formula used and the actual result obtained. Note also, in the case of a critical hit, the damage roll will be doubled.
 
 ## Accessing The Character Sheet Through Tokens
 
