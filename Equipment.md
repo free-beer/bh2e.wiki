@@ -32,11 +32,15 @@ General equipment cover anything from The Black Hack 2nd edition RPG that a char
 
 ![Example Character Sheet Action Icons](https://raw.githubusercontent.com/free-beer/bh2e/master/documentation/images/image010.png)
 
-On this dialog you can edit the name of your equipment item and provide a representative image for it too if you so want by clicking on the picture in the top left hand corner of the dialog. Below the this are three fields - one labelled Quantity, one labelled Usage Die and one labelled Rarity. The Quantity fields is used for items that are sold in groups of more than one. Quantity is really only used on items with a Usage Die but their are certain items that have a Usage Die that you should leave the quantity at 1 for (e.g. a quiver) unless it fits a model that you find workable for your tastes.
+On this dialog you can edit the name of your equipment item and provide a representative image for it too if you so want by clicking on the picture in the top left hand corner of the dialog. Below this are three fields - one labelled Quantity, one labelled Usage Die and one labelled Rarity. The Quantity fields is used for items that are sold in groups of more than one. Quantity is really only used on items with a Usage Die but their are certain items that have a Usage Die that you should leave the quantity at 1 for (e.g. a quiver) unless it fits a model that you find workable for your tastes.
 
 The Usage Die is a dropdown that allows for the selection of a die type. This die type will be the Usage Die for the item in question. Consult page 35 of The Black Hack 2nd Edition RPG rulebook for further information on the Usage Die. Rarity represents the equipment rarity setting as outlined on page 35 of The Black Hack 2nd Edition RPG book in the Equipment & Economy section.
 
 At the bottom of the dialog is an area for an item description. Roll your mouse over this area and Foundry will display an edit icon. Click on this icon and you'll get an edit area into which you can enter your description for the item. Remember to click the Save button on the edit area tool bar when you're happy with what you've entered.
+
+### How The Usage Die Works In The System
+
+As noted, items with a usage die also make use of the quantity field. The way the system works is an items quantity will be reduced by one every time the associated usage die reaches the exhausted state. This reflects the item being consumed completely. As long as the quantity value for an item remains above 0 then the usage die can be reset. Once the quantity reaches zero the usage die cannot be reset. This reflects the item supply having been completely used up and requiring a 'resupply'.
 
 ## Adding Equipment
 
