@@ -38,13 +38,15 @@ Note that there is a single action icon in the header for the armour area. This 
 
 There will be an entry in this section for all non-weapon and non-armour items that the character possesses. For each entry the section lists a name, a quantity possessed and a usage die if applicable. To the right of these details, for each piece of equipment, are a set of action icons. The icons listed will depend on whether or not an item of equipment makes use of the usage die.
 
-For items that do have a usage die then the first icon shown will roll the usage die for the item. If the usage die roll indicates a downgrade then the usage die will be automatically downgraded for the item. If the usage die reaches a state of exhausted then the items quantity will also be lowed by 1 to indicate that the item has been consumed. The second icon for items with a usage die will reset the usage die to it's normal maximum state. Using this icon does not consume the item and therefore will not lower the possessed quantity. The next two icons will raise and lower the quantity associated with the item by one for each click.
+For items that do have a usage die then the first icon shown will roll the usage die for the item. If the usage die roll indicates a downgrade then the usage die will be automatically downgraded for the item. If the usage die reaches a state of exhausted then the items quantity will also be lowered by 1 to indicate that the item has been consumed. The second icon for items with a usage die will reset the usage die to it's normal maximum state. Using this icon does not consume the item and therefore will not lower the possessed quantity. The next two icons will raise and lower the quantity associated with the item by one for each click.
 
 The final icon that will be shown in the equipment list of action icons will delete the equipment item from the characters equipment list. Note that this icon is always available, even for items without a usage die.
 
 #### Abilities
 
 Beneath the equipment list is the characters abilities area. This will be used to list abilities that the character has acquired from their race, class or any other source desired. The only action icon offered for abilities is the one to allow them to be removed from the list of character abilities. The abilities section of the character sheet will look something like the following...
+
+![Example Character Sheet Action Icons](https://raw.githubusercontent.com/free-beer/bh2e/master/documentation/images/image007.png)
 
 ### Spells Tab
 
